@@ -1,0 +1,34 @@
+﻿Name,EG,JP,ZH,Usage
+Title.Start,START,スタート,開始,Title Menu
+Title.Quit,QUIT,終了,離開,Title Menu
+UI.001,Message,メッセージ,訊息,UI Menu
+UI.002,OBSERVATION SUBJECT,観察対象,觀察對象,UI Menu
+UI.003,DAYS ELAPSED,経過日数,經過天數,UI Menu
+UI.004,TIME ELAPSED,経過時間,經過時間,UI Menu
+Text.001,It's getting late. \nHurry home.,もう遅いです。\n早く家に帰ってください。,已經很晚了，趕快回家吧。,WBP_Message
+Text.002,Turn left to go home.,左に曲がって\n家に帰ってください。,左轉回家。,WBP_Message
+Text.003,Go straight ahead to get home.,まっすぐ進んで\n家に帰ってください。,直走回家。,WBP_Message
+Text.004,"Next, turn left to go home.",次は、左に曲がって\n家に帰ってください。,接著，左轉回家。,WBP_Message
+Text.005,Keep going straight.,そのまま\nまっすぐ進んでください。,繼續直走。,WBP_Message
+Text.006,"Finally,\nkeep going and you'll be home.",最後に、\nそのまま進めば家に帰れます。,最後，再往前就可以回家了。,WBP_Message
+Text.007,You found it.,見つけましたね。,你找到了。,WBP_Message
+Text.008,I’ve told my coworkers many times to be careful when testing the data.,データをテストするときは\n気をつけるように、同僚には\n何度も伝えてきました。,我已經跟同事說過很多次，\n測試資料時要小心。,WBP_Message
+Text.009,I’m sorry for making you feel scared. Don’t worry—\nwe’re sorting out the server now.,怖い思いをさせてしまって\nすみません。大丈夫です。今、\nサーバーの問題に対応しています。,抱歉讓你感到害怕。別擔心，\n我們現在正在處理伺服器的問題。,WBP_Message
+Text.010,Everything will be back to\nnormal soon.,もうすぐ、\nすべて元通りになります。,很快，一切都會恢復正常。,WBP_Message
+Text.011,It won't open.,開きません。,無法打開。,WBP_Message
+Text.012,Please turn back.,引き返してください。,請往回走。,WBP_Message
+Text.013,Do not look back.,振り返らないでください。,不要回頭看。,WBP_Message
+Text.014,GO BACK!,戻ってください！,回去！,WBP_Message
+Text.015,Good Job!,よくできました。,做得很好！,WBP_Message
+Text.016,Enjoy your life.,人生を楽しんでください。,享受你的人生吧！,WBP_Message
+Pause.Resume,RESUME,再開,繼續,Pause Menu
+Pause.Settings,SETTINGS,設定,設定,Pause Menu
+Pause.ReturnToTitle,RETURN TO TITLE,タイトルへ戻る,返回標題畫面,Pause Menu
+Settings.InvertX,INVERT X,X軸反転,反轉 X 軸,Settings
+Settings.InvertY,INVERT Y,Y軸反転,反轉 Y 軸,Settings
+Settings.MouseSensitivity,MOUSE SENSITIVITY,マウス感度,滑鼠靈敏度,Settings
+Settings.GamepadSensitivity,GAMEPAD SENSITIVITY,ゲームパッド感度,手把靈敏度,Settings
+Settings.MotionBlur,MOTION BLUR,モーションブラー,動態模糊,Settings
+Settings.Back,BACK,戻る,返回,Settings
+Common.On,ON,オン,開,Common
+Common.Off,OFF,オフ,關,Common
