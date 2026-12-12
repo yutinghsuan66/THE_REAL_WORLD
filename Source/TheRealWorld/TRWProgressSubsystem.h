@@ -24,6 +24,9 @@ class THEREALWORLD_API UTRWProgressSubsystem
     GENERATED_BODY()
 
 public:
+    bool IsDayTransitionActive() const { return bDayTransitionActive; }
+    void SetDayTransitionActive(bool bActive) { bDayTransitionActive = bActive; }
+
     virtual void Initialize(
         FSubsystemCollectionBase& Collection
     ) override;
@@ -141,6 +144,8 @@ public:
     FTRWDayChanged OnDayChanged;
 
 private:
+    bool bDayTransitionActive = false;
+
     UPROPERTY()
     FGameplayTagContainer ProgressTags;
 

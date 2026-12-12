@@ -121,6 +121,18 @@ void ATRWDayEndTrigger::BeginPlay()
     }
 }
 
+void ATRWDayEndTrigger::EndPlay(const EEndPlayReason::Type EndPlayReason)
+{
+    if (bIsTransitioning)
+    {
+        if (UTRWProgressSubsystem* Progress = GetProgressSubsystem())
+        {
+            Progress->SetDayTransitionActive(false);
+        }
+    }
+    Super::EndPlay(EndPlayReason);
+}
+
 void ATRWDayEndTrigger::NotifyActorBeginOverlap(
     AActor* OtherActor
 )
@@ -261,6 +273,10 @@ void ATRWDayEndTrigger::BeginDayTransition(
     }
 
     bIsTransitioning = true;
+    if (UTRWProgressSubsystem* Progress = GetProgressSubsystem())
+    {
+        Progress->SetDayTransitionActive(true);
+    }
 
     TransitionPawn = PlayerPawn;
 
@@ -451,6 +467,10 @@ void ATRWDayEndTrigger::FinishDayTransition()
     TransitionPlayerController = nullptr;
 
     bIsTransitioning = false;
+    if (UTRWProgressSubsystem* Progress = GetProgressSubsystem())
+    {
+        Progress->SetDayTransitionActive(false);
+    }
 
     ConfigureTriggerCollision();
 

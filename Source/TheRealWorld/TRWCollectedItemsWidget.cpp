@@ -1,4 +1,6 @@
 #include "TRWCollectedItemsWidget.h"
+#include "TRWProgressSubsystem.h"
+#include "Engine/GameInstance.h"
 
 #include "Blueprint/WidgetTree.h"
 #include "Brushes/SlateRoundedBoxBrush.h"
@@ -122,7 +124,9 @@ void UTRWCollectedItemsWidget::RefreshItemsVisibility()
 {
     if (ItemsBox)
     {
-        const ESlateVisibility ItemsVisibility = (bComputerTransitionActive || CVarHideCollectedItems.GetValueOnGameThread())
+        const UTRWProgressSubsystem* Progress = UGameInstance::GetSubsystem<UTRWProgressSubsystem>(GetGameInstance());
+        const bool bHideForDayTransition = Progress && Progress->IsDayTransitionActive();
+        const ESlateVisibility ItemsVisibility = (bHideForDayTransition || bComputerTransitionActive || CVarHideCollectedItems.GetValueOnGameThread())
             ? ESlateVisibility::Collapsed : ESlateVisibility::HitTestInvisible;
         if (ItemsBox->GetVisibility() != ItemsVisibility)
         {
