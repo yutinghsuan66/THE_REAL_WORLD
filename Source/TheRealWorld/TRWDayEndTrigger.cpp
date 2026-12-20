@@ -1,12 +1,14 @@
 #include "TRWDayEndTrigger.h"
 
 #include "TRWMessageWidget.h"
+#include "TRWCollectedItemsWidget.h"
 #include "TRWTitlePlayerController.h"
 #include "TRWProgressSubsystem.h"
 #include "TRWRewindComponent.h"
 #include "TRWLocalizationSubsystem.h"
 
 #include "Blueprint/UserWidget.h"
+#include "Blueprint/WidgetBlueprintLibrary.h"
 #include "Camera/PlayerCameraManager.h"
 #include "Components/BoxComponent.h"
 #include "Components/Widget.h"
@@ -493,6 +495,18 @@ void ATRWDayEndTrigger::HandleFinalDayReached(
     }
 
     bFinalDayTriggered = true;
+
+    TArray<UUserWidget*> CollectedItemsWidgets;
+    UWidgetBlueprintLibrary::GetAllWidgetsOfClass(
+        PlayerController, CollectedItemsWidgets,
+        UTRWCollectedItemsWidget::StaticClass(), true);
+    for (UUserWidget* Widget : CollectedItemsWidgets)
+    {
+        if (Widget->GetOwningPlayer() == PlayerController)
+        {
+            Widget->RemoveFromParent();
+        }
+    }
 
     TransitionPawn = PlayerPawn;
 
